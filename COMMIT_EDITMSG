@@ -1,0 +1,7 @@
+Grant and revoke roles based on user status keyword presence
+
+Add a `presenceUpdate` event listener to manage role assignments based on whether a user's status contains the keyword "blef". This includes adding the role when the keyword is present and removing it when it's absent, logging these actions to a specified channel.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: 5aa4bb43-7657-4d17-bc63-09e25e72a96d
+Replit-Commit-Checkpoint-Type: full_checkpoint
